@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fefce9;
+    color: #3a3a3a;
+    line-height: 1.6;
+}
+
+header {
+    background-color: rgb(255, 215, 152);
+    padding: 20px 40px;
+    text-align: center;
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #3a3a3a;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: rebeccapurple;
+}
+
+header nav a:first-child span:first-child {
+    color: #3a3a3a;
+}
+
+header nav a:first-child span:last-child {
+    color: rebeccapurple;
+}
+
+header figure {
+    margin-top: 10px;
+}
+
+header figure img {
+    width: 100%;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+main {
+    background-color: rgb(254, 236, 121);
+    padding: 40px 20px;
+    min-height: 60vh;
+}
+
+main h1 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    color: #3a3a3a;
+    font-weight: 900;
+}
+
+main section:nth-of-type(2) figure {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+main section:nth-of-type(2) figure img {
+    width: 180px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+main section:nth-of-type(2) figure img:hover {
+    transform: scale(1.05);
+}
+
+main section:nth-of-type(2) figure a {
+    display: block;
+    text-align: center;
+    margin-top: 8px;
+    color: rebeccapurple;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+main section:nth-of-type(2) figure a:hover {
+    color: #591b8a;
+}
+
+footer {
+    background-color: rgb(240, 222, 193);
+    padding: 15px 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #3a3a3a;
+    margin-top: 40px;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+footer hr {
+    margin-bottom: 10px;
+    border-color: #d8c8a1;
+}
+
+article figure img {
+    width: 220px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+article figure img:hover {
+    transform: scale(1.07);
+}
+
+article figure a {
+    display: inline-block;
+    margin-top: 8px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    color: rebeccapurple;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+article figure a:hover {
+    color: #350d54;
+}
+
+form legend {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: rebeccapurple;
+    padding: 0 10px;
+}
+
+form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.8px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form textarea:focus {
+    border-color: rebeccapurple;
+    outline: none;
+}
+
+form button {
+    margin-top: 20px;
+    background-color: rebeccapurple;
+    color: white;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: block;
+    width: 100%;
+}
+
+form button:hover {
+    background-color: #591b8a;
+}
